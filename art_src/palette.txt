@@ -1,0 +1,24 @@
+k 1f1822 ink
+n 3b2f3d bitumen
+m 5a4a58 bitumen light
+d 7a4e2e reed dark
+r b57d3e reed
+y e8c06a reed light
+p fbf0d4 paper
+D 17464f river deep
+w 2b7a78 river
+l 6dbf9f river light
+g 21452f palm dark
+G 4b7d3a palm
+c 86b848 cabbage
+C cfe08a cabbage light
+R c8393b pomegranate
+b 2a5fc0 bead blue
+o e08a4f clay
+a 7d7a86 wolf grey
+A c0b8b4 wolf light
+B 8c4a34 goat brown
+s d4ac88 stone
+S a67d6c stone shade
+q 7a5a5e stone dark
+P ecd2b0 stone edge and cloud
