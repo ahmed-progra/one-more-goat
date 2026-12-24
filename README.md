@@ -52,6 +52,6 @@ godot --headless --fixed-fps 60 --path . --script res://tests/play.gd  # the rea
 
 ## Credits
 
-Game by [ahmed-progra](https://github.com/ahmed-progra). Code, pictures, fonts and sounds were made with the help of Claude; no outside art or recordings are in it. The sounds are placeholders. Made with [Godot Engine](https://godotengine.org), whose licenses are in [GODOT_LICENSE.txt](GODOT_LICENSE.txt).
+Game by [ahmed-progra](https://github.com/ahmed-progra). Code, pictures, fonts and sounds were made with the help of Claude; no outside art or recordings are in it. The sounds are placeholders. Made with [Godot Engine](https://godotengine.org), whose licenses are in [GODOT_NOTICES.txt](GODOT_NOTICES.txt).
 
 The game itself has no open license yet: you may play and read it, all other rights are reserved.
